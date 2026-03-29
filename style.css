@@ -1,0 +1,31 @@
+﻿body {
+  text-align: center;
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  font-family: Arial;
+  overflow: hidden;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  font-size: 1.5em;
+}
+
+#gameArea {
+  height: 500px;
+  border: 2px solid white;
+  position: relative;
+}
+
+.heart {
+  position: absolute;
+  font-size: 2em;
+  cursor: pointer;
+  animation: fall linear;
+}
+
+@keyframes fall {
+  from { top: -50px; }
+  to { top: 500px; }
+}
